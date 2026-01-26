@@ -40,7 +40,7 @@
     "critters": "^0.0.25",
     "embla-carousel-react": "^8.3.0",
     "framer-motion": "^11.11.10",
-    "glob": "^11.0.0",
+    "glob": "^11.1.0",
     "https-localhost": "^4.7.1",
     "lru-cache": "^11.0.1",
     "lucide-react": "^0.453.0",
