@@ -16,7 +16,7 @@
     "@ducanh2912/next-pwa": "^10.2.9",
     "@eslint/config-array": "^0.18.0",
     "@eslint/object-schema": "^2.1.4",
-    "@humeai/voice-react": "^0.1.17",
+    "@humeai/voice-react": "^0.1.22",
     "@jridgewell/sourcemap-codec": "^1.5.0",
     "@million/lint": "^1.0.11",
     "@next/bundle-analyzer": "^15.0.1",
